@@ -5,21 +5,21 @@
 class Nanos3 < Formula
   desc "Tiny S3-compatible object store with a live web dashboard"
   homepage "https://github.com/jclement/nanos3"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jclement/nanos3/releases/download/v0.2.1/nanos3_0.2.1_darwin_amd64.tar.gz"
-      sha256 "5c8875d5f17b4cf6bb9fad1cc37fcdaf47ca7d953ed9e202f1943e53a0c16131"
+      url "https://github.com/jclement/nanos3/releases/download/v0.2.2/nanos3_0.2.2_darwin_amd64.tar.gz"
+      sha256 "2a3e66415112b073b4cd8d3d193d2cb9e75fd0ec3c7e8153c7d25f3a108ef072"
 
       define_method(:install) do
         bin.install "nanos3"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jclement/nanos3/releases/download/v0.2.1/nanos3_0.2.1_darwin_arm64.tar.gz"
-      sha256 "5f5e8a686cd5adceb634c394e575261f3ae9eff9c8a4504af596e4e8fca21b86"
+      url "https://github.com/jclement/nanos3/releases/download/v0.2.2/nanos3_0.2.2_darwin_arm64.tar.gz"
+      sha256 "e11d47f8e0a448e92c7b5caa1db64238cd2084d288d7d37ed7a39f32af778646"
 
       define_method(:install) do
         bin.install "nanos3"
@@ -29,15 +29,15 @@ class Nanos3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jclement/nanos3/releases/download/v0.2.1/nanos3_0.2.1_linux_amd64.tar.gz"
-      sha256 "0f2a57e191e7f295c939436d698ade6dd8cdf76bc6366aaace5418fe9a2b856e"
+      url "https://github.com/jclement/nanos3/releases/download/v0.2.2/nanos3_0.2.2_linux_amd64.tar.gz"
+      sha256 "96fb65dc779887fedb8e45cf8e93153a1f1f8168eb192e5c6b1ba23b75387adc"
       define_method(:install) do
         bin.install "nanos3"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jclement/nanos3/releases/download/v0.2.1/nanos3_0.2.1_linux_arm64.tar.gz"
-      sha256 "dc96713e93532caed18c9e3c28ddf95dbd0689f69b016eb7ae7f6cf5009fa7ed"
+      url "https://github.com/jclement/nanos3/releases/download/v0.2.2/nanos3_0.2.2_linux_arm64.tar.gz"
+      sha256 "57edf5c2e8299cc6e0210172d8d4175c3c998ac203b69983560213fd1c66731f"
       define_method(:install) do
         bin.install "nanos3"
       end
