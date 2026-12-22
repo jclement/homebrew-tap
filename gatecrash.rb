@@ -5,21 +5,21 @@
 class Gatecrash < Formula
   desc "Gatecrash tunnel client"
   homepage "https://github.com/jclement/gatecrash"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash_darwin_amd64.tar.gz"
-      sha256 "131a42a0afd73b8890ff195f7672c594e595b7b282d94ff5e48691ddb5716ad9"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash_darwin_amd64.tar.gz"
+      sha256 "4782f38a9071c100d83d1da66041a756498f75a786df3aa0c072f463773a2349"
 
       define_method(:install) do
         bin.install "gatecrash"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash_darwin_arm64.tar.gz"
-      sha256 "328f4cb24611824472ae9f4daf3a0dbc0582f37ed7ca11a2ea2bdc609d981d1e"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash_darwin_arm64.tar.gz"
+      sha256 "f1f3b28d1e8ff8ca5bf6d603462e04eb56e2744569109a31bd5e5297c3b53efe"
 
       define_method(:install) do
         bin.install "gatecrash"
@@ -29,15 +29,15 @@ class Gatecrash < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash_linux_amd64.tar.gz"
-      sha256 "2d9fb1a38436918f994a5ab31af4062d643d735ba5b7987c804d053561aed83b"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash_linux_amd64.tar.gz"
+      sha256 "42c46021b68d6be12663027d7fab2b90e62804931683a75858c02c4d1301b757"
       define_method(:install) do
         bin.install "gatecrash"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash_linux_arm64.tar.gz"
-      sha256 "a75fe57fc46a17ced89a4e61352a6afd247427ddcbbd0357d6725ce22d54c0e5"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash_linux_arm64.tar.gz"
+      sha256 "e72df49d74b62bf5a228df3425f4c9d45b52dad93c4c6e2c3949ef18017d4494"
       define_method(:install) do
         bin.install "gatecrash"
       end
