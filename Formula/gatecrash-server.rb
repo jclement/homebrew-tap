@@ -5,21 +5,21 @@
 class GatecrashServer < Formula
   desc "Gatecrash tunnel server with admin panel and automatic TLS"
   homepage "https://github.com/jclement/gatecrash"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash-server_darwin_amd64.tar.gz"
-      sha256 "9c022faf7c1a29c6f29248ff3302df4b13d2c8e11a589e0918bf79c6bdf2aac6"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash-server_darwin_amd64.tar.gz"
+      sha256 "b43e251ec52bca3047474b62701e9533e99901b897f81d73944d289294a976a4"
 
       define_method(:install) do
         bin.install "gatecrash-server"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash-server_darwin_arm64.tar.gz"
-      sha256 "da4effd2490b0447209fbd5d9d0bce53e0ecc5903a609823eb67ed321412d7dc"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash-server_darwin_arm64.tar.gz"
+      sha256 "29dfbf5bbafebc5936d1738745102ea402d82a9ea5ce1d774a41467a4de029ff"
 
       define_method(:install) do
         bin.install "gatecrash-server"
@@ -29,15 +29,15 @@ class GatecrashServer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash-server_linux_amd64.tar.gz"
-      sha256 "d3d69915bc78d08964b237a15e553a7c1f966acbc389ff64d8888a1cc1386e10"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash-server_linux_amd64.tar.gz"
+      sha256 "fb5a7d5605eb71a4c9a02044daf23e9e568e8d7b0d55eeaecfd766cf9b644f0a"
       define_method(:install) do
         bin.install "gatecrash-server"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jclement/gatecrash/releases/download/v0.10.0/gatecrash-server_linux_arm64.tar.gz"
-      sha256 "e4c7889237e8caf1cce40ca96b64277db1a56f8542a17a329b419162f343fa0e"
+      url "https://github.com/jclement/gatecrash/releases/download/v0.10.1/gatecrash-server_linux_arm64.tar.gz"
+      sha256 "e302dccb38f76a91e4485173f17f5b80996f82838dd388a04378cf1f253ba6c8"
       define_method(:install) do
         bin.install "gatecrash-server"
       end
